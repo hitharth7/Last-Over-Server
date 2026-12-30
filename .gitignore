@@ -1,0 +1,9 @@
+# Shared rarity counts and the temporary file used for atomic saves
+/picks-v*.json
+/picks-v*.json.tmp
+
+# Local configuration and macOS metadata
+.env
+.env.*
+!.env.example
+.DS_Store
